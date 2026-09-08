@@ -1,0 +1,3 @@
+Fixed version: images restored into assets folder from earlier visual web version.
+Services section now uses 3 short first-view package tiles with images and detailed anonymised examples below.
+Microsoft Clarity remains active; Plausible is absent.

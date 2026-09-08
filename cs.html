@@ -20,6 +20,24 @@ body:not(.standard-mode){background:radial-gradient(circle at 12% 0%,rgba(46,123
 .example strong{display:block;margin-bottom:6px}
 body:not(.standard-mode) .example{background:rgba(120,210,230,.07)!important;border-color:rgba(120,210,230,.16)!important}
 
+
+.package-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:20px}
+.package-summary .card{display:flex;flex-direction:column}
+.package-summary .card p{font-size:.98rem}
+.package-image{margin:-22px -22px 18px;overflow:hidden;border-radius:22px 22px 0 0;background:#0b1018;border-bottom:1px solid var(--line)}
+.package-image img{display:block;width:100%;height:180px;object-fit:cover}
+.package-details{margin-top:24px;display:grid;gap:18px}
+.detail-block{display:grid;grid-template-columns:.78fr 1.22fr;gap:22px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 10px 28px rgba(10,25,40,.055)}
+.detail-block h3{font-size:1.35rem;margin-bottom:10px}
+.detail-block .example{margin-top:12px;padding:15px 16px;border-radius:16px;background:rgba(46,123,215,.055);border:1px solid rgba(46,123,215,.10)}
+.detail-block .example strong{display:block;margin-bottom:6px}
+.detail-block .side-note{padding:17px;border-radius:18px;background:rgba(31,45,58,.045);border:1px solid var(--line)}
+body:not(.standard-mode) .detail-block{background:rgba(11,16,24,.94)!important;border-color:rgba(255,255,255,.10)!important}
+body:not(.standard-mode) .detail-block .example{background:rgba(120,210,230,.07)!important;border-color:rgba(120,210,230,.16)!important}
+body:not(.standard-mode) .detail-block .side-note{background:rgba(255,255,255,.045)!important;border-color:rgba(255,255,255,.10)!important}
+body:not(.standard-mode) .package-image{border-color:rgba(255,255,255,.10)!important}
+@media(max-width:920px){.package-summary,.detail-block{grid-template-columns:1fr}.package-image img{height:220px}}
+
 </style>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -41,54 +59,45 @@ body:not(.standard-mode) .example{background:rgba(120,210,230,.07)!important;bor
     </div>
     <a class="btn dark" href="poptavka.html">Otevřít poptávkový formulář</a>
   </div>
-  <p class="intro">Nabídka už nestojí na „dopravní infrastruktuře“ jako hlavní tržní škatulce. Mosty, dopravní aktiva, BIM, uhlík a výzkumné projekty zůstávají důkazem technické hloubky. Obchodní nabídka je zaměřená na lepší investiční rozhodnutí dříve, než se uzamkne cena, rozsah a zadání.</p>
-  <div class="services">
+  <p class="intro">Nejprve jsou služby představené stručně ve třech dlaždicích. Detailnější vysvětlení a anonymizované příklady jsou pod nimi, aby první pohled zůstal přehledný.</p>
+
+  <div class="package-summary">
     <article class="card">
+      <div class="package-image"><img src="assets/carbon-delivery-concept.png" alt="Strategická rozhodovací podpora pro aktiva"/></div>
       <div class="service-title"><span class="no">1</span><h3>Strategic Asset Decision Review</h3></div>
-      <p>Nezávislá revize plánované investice, asset rozhodnutí, technického směru nebo zadávacího předpokladu před tím, než se stane drahým.</p>
-      <ul>
-        <li>decision memo pro vedení,</li>
-        <li>CAPEX / OPEX / carbon / risk logika,</li>
-        <li>porovnání variant a doporučený další krok.</li>
-      </ul>
-      <div class="package-examples">
-        <h3>Typové anonymizované příklady</h3>
-        <div class="example"><strong>Městské parkovací nebo mobilitní aktivum před soutěží.</strong> Revize konstrukčního konceptu, materiálové náročnosti, uhlíkového dopadu, údržby, provozní logiky a rizika zbytečných lifecycle nákladů.</div>
-        <div class="example"><strong>Developerský projekt před uzamčením zadání.</strong> Ověření předpokladů, které v konceptu vypadají jako detail, ale později ovlivní cenu, fázování, nároky zhotovitele, ESG pozici nebo dlouhodobou hodnotu aktiva.</div>
-      </div>
+      <p>Nezávislá revize před tím, než se investice, zadání, soutěžní směr nebo asset rozhodnutí stane drahým.</p>
       <a class="more" href="strategicka-revize-asset-rozhodnuti.html">Detail →</a>
     </article>
 
     <article class="card">
+      <div class="package-image"><img src="assets/data-standards-concept.png" alt="flatBIM a fullBIM asset data strategie"/></div>
       <div class="service-title"><span class="no">2</span><h3>flatBIM / fullBIM Asset Data Strategy</h3></div>
-      <p>Praktická strategie, jak převést existující dokumentaci, 2D výkresy, PDF, zaměření a roztříštěné evidence do použitelné digitální informace o aktivech.</p>
-      <ul>
-        <li>rozhodnutí flatBIM vs fullBIM,</li>
-        <li>minimální užitečná asset data struktura,</li>
-        <li>požadavky na projektanty, zhotovitele a předání dat.</li>
-      </ul>
-      <div class="package-examples">
-        <h3>Typové anonymizované příklady</h3>
-        <div class="example"><strong>Velký veřejný archiv založený převážně na 2D dokumentaci.</strong> Rozhodnout, kde má smysl fullBIM a kde je obchodně chytřejší flatBIM: strukturovaná data navázaná na výkresy, aktiva, prohlídky a rozhodnutí bez zbytečného modelování.</div>
-        <div class="example"><strong>Portfolio existujících budov nebo infrastruktury.</strong> Převést nejednotnou dokumentaci na praktickou asset data vrstvu pro údržbu, technické hodnocení, prioritizaci investic a budoucí zadávání.</div>
-      </div>
+      <p>Praktická cesta od 2D/PDF/starší dokumentace k použitelným asset datům: kdy stačí flatBIM a kdy je obhajitelný fullBIM.</p>
       <a class="more" href="flatbim-fullbim-asset-data-strategie.html">Detail →</a>
     </article>
 
     <article class="card">
+      <div class="package-image"><img src="assets/digitalizace-stavebnictvi-renewables.png" alt="Carbon energy a resilience rozhodovací podpora"/></div>
       <div class="service-title"><span class="no">3</span><h3>Carbon, Energy &amp; Resilience Decision Support</h3></div>
-      <p>Včasné review uhlíku, materiálů, energetických systémů, HVAC předpokladů, BESS, flexibility a provozní resilience u komplexních aktiv.</p>
-      <ul>
-        <li>carbon a lifecycle value screening,</li>
-        <li>review energetické / HVAC / resilience koncepce,</li>
-        <li>Toola, ontologie a R&amp;D rozhodovací logika.</li>
-      </ul>
-      <div class="package-examples">
-        <h3>Typové anonymizované příklady</h3>
-        <div class="example"><strong>Smíšený developerský celek nebo kampusová energetika.</strong> Nezávislé ověření HVAC a energetických předpokladů dříve, než se propíší do návrhu, rozpočtu nebo soutěžního balíčku.</div>
-        <div class="example"><strong>Energeticky náročné výzkumné nebo datacentrové aktivum.</strong> Rozhodovací podpora pro BESS, flexibilitu, resilience, provozní kontinuitu, uhlíkovou intenzitu a datové porovnání scénářů.</div>
-      </div>
+      <p>Včasná rozhodovací podpora pro uhlík, lifecycle value, HVAC předpoklady, energetickou flexibilitu, BESS a provozní resilience.</p>
       <a class="more" href="carbon-energy-resilience-decision-support-cz.html">Detail →</a>
+    </article>
+  </div>
+
+  <div class="package-details">
+    <article class="detail-block">
+      <div><h3>1. Strategic Asset Decision Review</h3><p>Pro developery, vlastníky aktiv a veřejné klienty, kteří potřebují seniorní nezávislý pohled před uzamčením projektového směru.</p><ul><li>decision memo pro vedení,</li><li>CAPEX / OPEX / carbon / risk logika,</li><li>porovnání variant a doporučený další krok.</li></ul></div>
+      <div class="side-note"><div class="example"><strong>Městské parkovací nebo mobilitní aktivum před soutěží.</strong> Revize konstrukčního konceptu, materiálové náročnosti, uhlíkového dopadu, údržby, provozní logiky a rizika zbytečných lifecycle nákladů.</div><div class="example"><strong>Developerský projekt před uzamčením zadání.</strong> Ověření předpokladů, které v konceptu vypadají jako detail, ale později ovlivní cenu, fázování, nároky zhotovitele, ESG pozici nebo dlouhodobou hodnotu aktiva.</div></div>
+    </article>
+
+    <article class="detail-block">
+      <div><h3>2. flatBIM / fullBIM Asset Data Strategy</h3><p>Pro vlastníky existujících aktiv, kde podklady často tvoří 2D dokumentace, PDF, roztříštěné evidence a nejednotné záznamy.</p><ul><li>rozhodnutí flatBIM vs fullBIM,</li><li>minimální užitečná asset data struktura,</li><li>požadavky na projektanty, zhotovitele a předání dat.</li></ul></div>
+      <div class="side-note"><div class="example"><strong>Velký veřejný archiv založený převážně na 2D dokumentaci.</strong> Rozhodnout, kde má smysl fullBIM a kde je obchodně chytřejší flatBIM: strukturovaná data navázaná na výkresy, aktiva, prohlídky a rozhodnutí bez zbytečného modelování.</div><div class="example"><strong>Portfolio existujících budov nebo infrastruktury.</strong> Převést nejednotnou dokumentaci na praktickou asset data vrstvu pro údržbu, technické hodnocení, prioritizaci investic a budoucí zadávání.</div></div>
+    </article>
+
+    <article class="detail-block">
+      <div><h3>3. Carbon, Energy &amp; Resilience Decision Support</h3><p>Pro komplexní aktiva, kde uhlík, energetická koncepce, HVAC předpoklady a kontinuita provozu ovlivňují cenu i dlouhodobou hodnotu.</p><ul><li>carbon a lifecycle value screening,</li><li>review energetické / HVAC / resilience koncepce,</li><li>Toola, ontologie a R&amp;D rozhodovací logika.</li></ul></div>
+      <div class="side-note"><div class="example"><strong>Smíšený developerský celek nebo kampusová energetika.</strong> Nezávislé ověření HVAC a energetických předpokladů dříve, než se propíší do návrhu, rozpočtu nebo soutěžního balíčku.</div><div class="example"><strong>Energeticky náročné výzkumné nebo datacentrové aktivum.</strong> Rozhodovací podpora pro BESS, flexibilitu, resilience, provozní kontinuitu, uhlíkovou intenzitu a datové porovnání scénářů.</div></div>
     </article>
   </div>
 </section>
