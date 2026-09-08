@@ -1,0 +1,4 @@
+Homepage services section rewritten into 3 packages.
+Examples are anonymised and do not name specific clients/projects.
+Terminology flatBIM / fullBIM is used explicitly.
+Microsoft Clarity analytics, hidden from public website, remains active.

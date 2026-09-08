@@ -14,6 +14,12 @@ h2{margin:0;color:var(--text);font-size:clamp(1.8rem,3vw,2.75rem);line-height:1.
 .energy-toggle{position:fixed;top:72px;right:22px;z-index:99999;display:inline-flex;align-items:center;gap:9px;padding:7px 9px 7px 12px;border-radius:999px;background:rgba(3,6,10,.78);border:1px solid rgba(120,210,230,.24);color:rgba(230,240,248,.9);font-size:12px;font-weight:800;box-shadow:0 12px 28px rgba(0,0,0,.36);backdrop-filter:blur(12px)}.energy-toggle button{appearance:none;border:0;border-radius:999px;padding:6px 10px;cursor:pointer;color:#041014;background:linear-gradient(135deg,#44d4e6,#87f0a4);font-weight:950;font-size:11px}body.standard-mode .energy-toggle{background:rgba(255,255,255,.90);color:#243445;border-color:rgba(20,38,55,.12)}body.standard-mode .energy-toggle button{color:#fff;background:linear-gradient(135deg,#5b6673,#1e69c8)}
 body:not(.standard-mode){background:radial-gradient(circle at 12% 0%,rgba(46,123,215,.10),transparent 24%),radial-gradient(circle at 88% 4%,rgba(68,212,230,.08),transparent 22%),linear-gradient(180deg,#05070a 0%,#070b10 340px,#05070a 100%)!important;color:#dce7ef!important}body:not(.standard-mode) .topbar,body:not(.standard-mode) .hero{background:linear-gradient(120deg,rgba(2,5,9,.98),rgba(8,15,23,.96)),repeating-linear-gradient(112deg,rgba(255,255,255,.025) 0 1px,transparent 1px 18px)!important;border-color:rgba(255,255,255,.08)!important}body:not(.standard-mode) .brand,body:not(.standard-mode) .back,body:not(.standard-mode) .nav a,body:not(.standard-mode) h1,body:not(.standard-mode) h2,body:not(.standard-mode) h3,body:not(.standard-mode) h4,body:not(.standard-mode) label,body:not(.standard-mode) strong{color:#f4f8fb!important}body:not(.standard-mode) .section,body:not(.standard-mode) .card,body:not(.standard-mode) .tile,body:not(.standard-mode) .profile,body:not(.standard-mode) .contact-lines{background:rgba(11,16,24,.94)!important;border-color:rgba(255,255,255,.10)!important;color:#dce7ef!important;box-shadow:0 18px 46px rgba(0,0,0,.42)!important}body:not(.standard-mode) p,body:not(.standard-mode) li,body:not(.standard-mode) .lead,body:not(.standard-mode) .intro,body:not(.standard-mode) .small,body:not(.standard-mode) .value-line,body:not(.standard-mode) .line{color:#b8c7d4!important}body:not(.standard-mode) a{color:#78d2e6!important}body:not(.standard-mode) .btn,body:not(.standard-mode) .more{background:rgba(255,255,255,.06)!important;border-color:rgba(120,210,230,.20)!important;color:#e9f7fb!important;box-shadow:none!important}body:not(.standard-mode) .btn.primary,body:not(.standard-mode) .nav a.primary{background:linear-gradient(135deg,#ff6b2c,#b94216)!important;color:#fff!important;border-color:transparent!important}body:not(.standard-mode) input,body:not(.standard-mode) textarea,body:not(.standard-mode) select{background:#090e15!important;color:#e9f2f7!important;border-color:rgba(255,255,255,.16)!important}body:not(.standard-mode) img{filter:brightness(.90) contrast(1.02)}
 @media(max-width:920px){.hero-inner{grid-template-columns:1fr;padding-top:52px}.services,.split,.contact,.grid2,.grid3,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.nav{display:none}.section-head{align-items:flex-start;flex-direction:column}}@media(max-width:560px){.topbar-inner{align-items:flex-start;flex-direction:column}.section{padding:24px;border-radius:24px}.line{flex-direction:column;gap:2px}.energy-toggle{top:auto;right:14px;bottom:14px}}
+
+.package-examples{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.example{margin-top:14px;padding:15px 16px;border-radius:16px;background:rgba(46,123,215,.055);border:1px solid rgba(46,123,215,.10)}
+.example strong{display:block;margin-bottom:6px}
+body:not(.standard-mode) .example{background:rgba(120,210,230,.07)!important;border-color:rgba(120,210,230,.16)!important}
+
 </style>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -25,11 +31,68 @@ body:not(.standard-mode){background:radial-gradient(circle at 12% 0%,rgba(46,123
 <script defer src="assets/analytics.js"></script></head><body><div class="energy-toggle" role="group" aria-label="Energy saver mode"><span>Energy saver</span><button type="button" id="energyToggle" aria-pressed="true">ON</button></div>
 <header class="topbar"><div class="topbar-inner"><a class="brand" href="index.html">Zdeněk <span>Fulka</span></a><nav class="nav"><a class="primary" href="#services">Services</a><a href="#clients">Clients</a><a href="#toola">Toola Lab</a><a href="#contact">Contact</a></nav><div class="lang"><a class="active" href="index.html">GB&nbsp;EN</a><a href="cs.html">CZ&nbsp;CS</a></div></div></header>
 <section class="hero"><div class="hero-inner"><div><div class="kicker">Capital projects · complex assets · lifecycle value</div><h1>Independent decision support for capital projects and complex assets.</h1><p class="lead">I help developers, asset owners, research campuses, data centres, public clients and project teams test key technical, carbon, BIM and lifecycle assumptions before they become expensive project decisions.</p><p class="value-line">The focus is the moment when a decision is still cheap to change, but its financial, operational and reputational impact is already material.</p><div class="actions"><a class="btn primary" href="request.html">Send project enquiry</a><a class="btn light" href="#services">View services</a><a class="btn" href="toola-ontology-lab.html">Toola Ontology Lab</a></div></div><aside class="profile"><div class="profile-photo"><a href="assets/profile-full.png" target="_blank" rel="noopener"><img src="assets/profile.jpg" alt="Zdeněk Fulka profile photo"/></a></div><h2>Zdeněk Fulka</h2><p>Capital project decision support · asset data · BIM · carbon · energy resilience · EU R&amp;D</p></aside></div></section>
-<main><section class="section" id="services"><div class="section-head"><div><div class="mini">Services</div><h2>High-value advisory packages</h2></div><a class="btn dark" href="request.html">Open enquiry form</a></div><p class="intro">The offer is intentionally broader than transport infrastructure. Transport, bridges and BIM remain proof of technical depth; the commercial offer is aimed at better capital decisions across complex assets.</p><div class="services"><article class="card"><div class="service-title"><span class="no">1</span><h3>Strategic Asset Decision Review</h3></div><p>Independent review before a major project, tender, design route or asset decision becomes expensive to change.</p><ul><li>decision memo for management</li><li>CAPEX / OPEX / carbon / risk logic</li><li>option comparison and recommendation</li></ul><a class="more" href="strategic-asset-decision-review.html">Detail →</a></article>
-<article class="card"><div class="service-title"><span class="no">2</span><h3>Developer BIM & Asset Data Strategy</h3></div><p>Help investors decide what data to require from designers and contractors so that useful asset data survives beyond handover.</p><ul><li>FULL BIM vs FLAT BIM strategy</li><li>EIR / AIR requirements</li><li>avoid overmodelling and unusable data</li></ul><a class="more" href="developer-bim-asset-data-strategy.html">Detail →</a></article>
-<article class="card"><div class="service-title"><span class="no">3</span><h3>Carbon & Lifecycle Value Review</h3></div><p>Carbon, materials and lifecycle value translated into decisions, not only into a carbon table.</p><ul><li>carbon screening</li><li>variant comparison</li><li>ESG claim and data-quality review</li></ul><a class="more" href="carbon-lifecycle-value-review.html">Detail →</a></article>
-<article class="card"><div class="service-title"><span class="no">4</span><h3>Energy & Resilience Concept Review</h3></div><p>Early independent review of BESS, flexibility, PV, backup power, energy chains and operational resilience concepts.</p><ul><li>energy concept review</li><li>BESS / flexibility opportunity scan</li><li>OPEX and operational-risk implications</li></ul><a class="more" href="energy-resilience-concept-review.html">Detail →</a></article>
-<article class="card"><div class="service-title"><span class="no">5</span><h3>R&D and Innovation Project Support</h3></div><p>Technical support for EU research projects, demonstrators and exploitation pathways.</p><ul><li>proposal architecture</li><li>WP and deliverable logic</li><li>Toola, FlexRICAN, RECONMATIC and RI-SPOND context</li></ul><a class="more" href="rd-project-support.html">Detail →</a></article></div></section>
+<main>
+
+<section class="section" id="services">
+  <div class="section-head">
+    <div>
+      <div class="mini">Services</div>
+      <h2>Three decision-support packages</h2>
+    </div>
+    <a class="btn dark" href="request.html">Open enquiry form</a>
+  </div>
+  <p class="intro">The offer is no longer built around “transport infrastructure” as the main market label. Bridges, transport assets, BIM, carbon and research projects remain proof of technical depth. The commercial offer is focused on helping investors and asset owners make better decisions before cost, scope and procurement are locked.</p>
+  <div class="services">
+    <article class="card">
+      <div class="service-title"><span class="no">1</span><h3>Strategic Asset Decision Review</h3></div>
+      <p>Independent review of a planned investment, asset decision, design direction or procurement assumption before it becomes expensive to change.</p>
+      <ul>
+        <li>decision memo for management,</li>
+        <li>CAPEX / OPEX / carbon / risk logic,</li>
+        <li>variant comparison and next-step recommendation.</li>
+      </ul>
+      <div class="package-examples">
+        <h3>Typical anonymised examples</h3>
+        <div class="example"><strong>Urban parking or mobility structure before tender.</strong> Review of structural concept, material intensity, carbon impact, maintainability, operational logic and whether the selected variant creates avoidable lifecycle cost.</div>
+        <div class="example"><strong>Developer scheme before locking the brief.</strong> Challenge of assumptions that look minor during concept design but later influence cost, phasing, procurement claims, ESG position or long-term asset value.</div>
+      </div>
+      <a class="more" href="strategic-asset-decision-review.html">Detail →</a>
+    </article>
+
+    <article class="card">
+      <div class="service-title"><span class="no">2</span><h3>flatBIM / fullBIM Asset Data Strategy</h3></div>
+      <p>Practical strategy for turning existing documentation, 2D drawings, PDFs, surveys and fragmented asset records into usable digital asset information.</p>
+      <ul>
+        <li>flatBIM vs fullBIM decision,</li>
+        <li>minimum useful asset data structure,</li>
+        <li>requirements for designers, contractors and handover.</li>
+      </ul>
+      <div class="package-examples">
+        <h3>Typical anonymised examples</h3>
+        <div class="example"><strong>Large public asset archive based mainly on 2D documentation.</strong> Decide where fullBIM is justified and where flatBIM is commercially smarter: structured data linked to drawings, assets, inspections and decisions without unnecessary modelling.</div>
+        <div class="example"><strong>Existing building or infrastructure portfolio.</strong> Convert messy documentation into a practical asset data layer for maintenance planning, condition review, investment prioritisation and future procurement.</div>
+      </div>
+      <a class="more" href="flatbim-fullbim-asset-data-strategy.html">Detail →</a>
+    </article>
+
+    <article class="card">
+      <div class="service-title"><span class="no">3</span><h3>Carbon, Energy &amp; Resilience Decision Support</h3></div>
+      <p>Early-stage review of carbon, materials, energy systems, HVAC assumptions, BESS, flexibility and operational resilience for complex assets.</p>
+      <ul>
+        <li>carbon and lifecycle value screening,</li>
+        <li>energy / HVAC / resilience concept review,</li>
+        <li>Toola, ontology and R&amp;D decision-support logic.</li>
+      </ul>
+      <div class="package-examples">
+        <h3>Typical anonymised examples</h3>
+        <div class="example"><strong>Mixed-use development or campus energy concept.</strong> Independent review of HVAC and energy assumptions before they become embedded in the design, budget or procurement package.</div>
+        <div class="example"><strong>Energy-intensive research or data-centre-type asset.</strong> Decision support around BESS, flexibility, resilience, operational continuity, carbon intensity and data-driven scenario comparison.</div>
+      </div>
+      <a class="more" href="carbon-energy-resilience-decision-support.html">Detail →</a>
+    </article>
+  </div>
+</section>
+
 <section class="section" id="clients"><div class="section-head"><div><div class="mini">Who this is for</div><h2>Where the offer has commercial value</h2></div></div><div class="grid3"><article class="tile"><h3>Developers and asset owners</h3><p>Large schemes, districts, campuses and portfolios where early technical decisions shape cost, value and ESG credibility.</p></article><article class="tile"><h3>Research campuses and data centres</h3><p>Energy-intensive assets where resilience, energy flexibility, data quality and operational continuity matter.</p></article><article class="tile"><h3>Public clients and project teams</h3><p>When a lean external specialist is needed between internal capacity and large consultancy structures.</p></article></div></section>
 <section class="section" id="toola"><div class="section-head"><div><div class="mini">Toola Ontology Lab</div><h2>Public landing layer for energy-chain decision support</h2></div><a class="btn dark" href="toola-ontology-lab.html">Open Toola Lab</a></div><p class="intro">The Toola pages remain included. They explain the method, data flows, ontology, provenance and live application link in a public, non-GitHub entry layer.</p></section>
 <section class="section" id="contact"><div class="section-head"><div><div class="mini">Contact</div><h2>Start with a focused enquiry</h2></div></div><div class="contact"><div><p class="intro">Send a short description of the decision, project, asset or R&amp;D concept. The form sends the enquiry without opening your email client.</p><div class="actions"><a class="btn primary" href="request.html">Open enquiry form</a><a class="btn light" href="https://www.linkedin.com/in/zdenek-fulka-3624731ba">LinkedIn</a></div></div><div class="contact-lines"><div class="line"><strong>Email</strong><a href="mailto:fulka@outlook.cz">fulka@outlook.cz</a></div><div class="line"><strong>Phone</strong><a href="tel:+420722659255">+420 722 659 255</a></div><div class="line"><strong>Web</strong><a href="https://www.fulka.eu">www.fulka.eu</a></div><div class="line"><strong>IČO</strong><span>14324172</span></div><div class="line"><strong>Data box</strong><span>4wxtj7b</span></div></div></div></section></main><footer>© 2026 Zdeněk Fulka · Independent decision support for capital projects and complex assets.</footer><script>(function(){var key="zf-energy-saver-mode";var btn=document.getElementById("energyToggle");if(!btn)return;function render(){var standard=localStorage.getItem(key)==="standard";document.body.classList.toggle("standard-mode",standard);btn.textContent=standard?"OFF":"ON";btn.setAttribute("aria-pressed",standard?"false":"true")}btn.addEventListener("click",function(){var standard=localStorage.getItem(key)==="standard";localStorage.setItem(key,standard?"energy":"standard");render()});render();})();</script></body></html>
