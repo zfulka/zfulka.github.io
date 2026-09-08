@@ -1,0 +1,2 @@
+Tato verze odstraňuje Plausible a nahrazuje jej Microsoft Clarity tracking kódem yf14dkmz4k.
+Analytics zůstává skrytá pro návštěvníky. Ponechán je poptávkový formulář a Toola Ontology Lab.

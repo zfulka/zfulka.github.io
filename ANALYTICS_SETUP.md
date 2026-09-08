@@ -1,60 +1,68 @@
-# Analytics setup for fulka.eu
+# Internal analytics setup – Microsoft Clarity
 
-This website contains a privacy-friendly Plausible-ready analytics layer.
+This file is for the website owner only. It is not linked from the public website.
 
-## What is already implemented
-
-All HTML pages include:
+The public pages contain Microsoft Clarity tracking code:
 
 ```html
-<script defer data-domain="fulka.eu" src="https://plausible.io/js/script.js"></script>
-<script defer src="assets/analytics.js"></script>
+https://www.clarity.ms/tag/yf14dkmz4k
 ```
 
-The local `assets/analytics.js` file tracks key clicks:
+Visitors do not see an Analytics section on the website.
 
-- email clicks
-- phone clicks
-- LinkedIn clicks
-- PDF downloads
-- service-detail links
-- live Toola app link: https://d1cvjk3uz0a1k2.cloudfront.net
+## Where to see the data
 
-## What still needs to be done
+Log in to Microsoft Clarity and open project:
 
-1. Create a Plausible Analytics account.
-2. Add the site domain as `fulka.eu`.
-3. In Plausible, check whether it expects `fulka.eu` or `www.fulka.eu`.
-4. If needed, change `data-domain="fulka.eu"` in all HTML files to `data-domain="www.fulka.eu"`.
-5. Upload the website to GitHub Pages.
-6. Open the website and test:
-   - page views,
-   - click on Contact,
-   - click on a PDF,
-   - click on Toola live app.
+```text
+Fulka.eu
+```
 
-## What you will be able to see
+Project ID:
 
-- visits and unique visitors,
-- countries and approximate geography,
-- sources such as LinkedIn / direct / search,
-- most visited pages,
-- clicked service details,
-- PDF downloads,
-- clicks to Toola.
+```text
+yf14dkmz4k
+```
 
-No personal names of visitors are collected.
+## What you will see in Clarity
 
-## Request form
-The site includes a no-local-email enquiry form:
-- EN: request.html
-- CS: poptavka.html
+- visits and sessions
+- pages visited
+- approximate geography / countries
+- referrers and traffic sources where available
+- devices and browsers
+- recordings of sessions
+- heatmaps
+- dead clicks / rage clicks where available
 
-The form posts to FormSubmit:
-https://formsubmit.co/fulka@outlook.cz
+## Custom events prepared in the website
 
-First submission may require confirmation of the recipient email address. After confirmation, visitors can submit from the website without opening their local email account or email client.
+The local file `assets/analytics.js` sends Clarity custom events for:
 
-Tracked events:
+- Contact Email Click
+- Phone Click
+- LinkedIn Click
+- PDF Download Click
+- Service Detail Click
 - Request Form Open
 - Request Form Submit
+- Toola Live App Click
+
+## Request form
+
+The website includes a no-local-email enquiry form:
+
+- English: `request.html`
+- Czech: `poptavka.html`
+
+It posts to:
+
+```html
+https://formsubmit.co/fulka@outlook.cz
+```
+
+The first form submission usually requires confirmation of the recipient email address. After confirmation, visitors can submit from the website without opening their local e-mail client.
+
+## Public wording
+
+There is no visible website section explaining analytics to visitors as a marketing block. Analytics is an internal owner-side tool for evaluating traffic and client targeting.

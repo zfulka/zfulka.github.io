@@ -1,0 +1,3 @@
+Tato verze ponechává analytics kód a měření pro majitele webu, ale odstraňuje viditelnou sekci Analytics z homepage.
+Analytics zůstává pouze interní nástroj přes Plausible + assets/analytics.js.
+Ponechán je poptávkový formulář a Toola Ontology Lab.
