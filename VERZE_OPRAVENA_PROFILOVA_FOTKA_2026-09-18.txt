@@ -1,0 +1,2 @@
+Opravena profilova fotografie. Pri obnoveni obrazku se do webu vratila starsi fotka; tato verze vraci spravnou pripravenou sadu profile.jpg a profile-full.png.
+Ostatni upravy zustavaji: 3 packages, flatBIM/fullBIM, Microsoft Clarity, poptavkovy formular, Toola Ontology Lab.

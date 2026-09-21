@@ -1,0 +1,1 @@
+Final simplified services version: homepage has 3 service package cards and one separate use-case section, no repeated package blocks. Preserved corrected profile photo, restored images, Microsoft Clarity, request form, Toola Ontology Lab, flatBIM/fullBIM terminology.
