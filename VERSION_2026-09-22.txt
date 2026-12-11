@@ -1,0 +1,9 @@
+Website revision 2026-09-22
+
+- Correct profile photo restored: glasses + lanyard version (not the old arms-crossed photo).
+- Services split into Private Investors & Developers and Public Asset Owners & Contracting Authorities.
+- Four pillars implemented for both audiences with audience-specific subservices and examples.
+- Pillar 4 added: Asset Passporting / Bridge Asset Passporting & Inspection Management.
+- flatBIM/fullBIM pages expanded with conclusions from the PhD discussion study: BIM as lifecycle data backbone; material passport; demolition scenarios; two-level validation; carbon + economics; information requirements; from waste to value.
+- Public profile section added: presentations, published papers, work in preparation, current updates.
+- Microsoft Clarity, enquiry forms, Toola Ontology Lab and energy-saver mode retained.
