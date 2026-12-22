@@ -55,7 +55,7 @@
       track("Request Form Open", { page: path, target: href, label: text });
       return;
     }
-    if (/strategic-asset|asset-decision|developer-bim|asset-data|carbon-lifecycle|energy-resilience|rd-project|vyzkumne-projekty|toola-ontology-lab|toola-ontologie-lab/i.test(href)) {
+    if (/strategic-asset|asset-decision|developer-bim|asset-data|carbon-lifecycle|energy-resilience|rd-project|vyzkumne-projekty|toola-ontology-lab|toola-ontologie-lab|public-bridge-passporting|pasportizace-mostu|flatbim-fullbim|carbon-energy-resilience/i.test(href)) {
       track("Service Detail Click", { page: path, target: href, label: text });
       return;
     }
